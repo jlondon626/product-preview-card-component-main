@@ -36,7 +36,6 @@ body {
 }
 
 img {
-  max-inline-size: 100%;
   width: 20rem;
   block-size: auto;
 }
@@ -135,7 +134,6 @@ button:hover {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 100%;
   }
 
   img {
